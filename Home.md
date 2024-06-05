@@ -1,4 +1,5 @@
-Welcome to the **Cheat Sheets** wiki!
+Welcome to the **Cheat Sheets**!
+
 # References 
 Currently available cheat sheets:
 - [C# & .NET](https://github.com/nastaran-motiee/cheat-sheets/wiki/%23-.NET-&-C%23)
