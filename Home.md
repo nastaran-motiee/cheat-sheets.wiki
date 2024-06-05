@@ -10,6 +10,8 @@ Click on the desired cheat sheet to see the details.
 #### [Docker](https://github.com/nastaran-motiee/cheat-sheets/wiki/Docker)
 ### E
 #### [Excel](https://github.com/nastaran-motiee/cheat-sheets/wiki/Excel)
+### G
+#### [General Programming Concepts](https://github.com/nastaran-motiee/cheat-sheets/wiki/General-Programming-Concepts)
 ### H
 #### [HTML](https://github.com/nastaran-motiee/cheat-sheets/wiki/HTML)
 ### L
