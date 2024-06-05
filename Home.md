@@ -1,6 +1,6 @@
 Welcome to the **Cheat Sheets**!
 
-# References 
+# References alphabetically ordered
 Currently available cheat sheets are listed below in alphabetical order.
 Click on the desired cheat sheet to see the details.
 #### C
