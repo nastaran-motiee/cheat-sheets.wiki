@@ -1,10 +1,26 @@
 Welcome to the **Cheat Sheets**!
 
 # References 
-Currently available cheat sheets:
-- [C# & .NET](./#-.NET-&-C#.md)
-- [Docker](./Docker.md)
-- [Excel](./Excel.md)
-- [Linux Commands](./Linux.md)
-- [React Native](./ReactNative.md)
-- [Markdown](./Markdown.md)
+Currently available cheat sheets are listed below in alphabetical order.
+Click on the desired cheat sheet to see the details.
+#### C
+- [C# & .NET](https://github.com/nastaran-motiee/cheat-sheets/wiki/C%23-&-.NET)
+- [CSS](https://github.com/nastaran-motiee/cheat-sheets/wiki/CSS)
+#### D
+- [Docker](https://github.com/nastaran-motiee/cheat-sheets/wiki/Docker)
+#### E
+- [Excel](https://github.com/nastaran-motiee/cheat-sheets/wiki/Excel)
+#### H
+- [HTML](https://github.com/nastaran-motiee/cheat-sheets/wiki/HTML)
+#### L
+- [Linux](https://github.com/nastaran-motiee/cheat-sheets/wiki/Linux)
+#### M
+- [Markdown](https://github.com/nastaran-motiee/cheat-sheets/wiki/Markdown)
+#### R
+- [React Native](https://github.com/nastaran-motiee/cheat-sheets/wiki/React-Native)
+#### V
+- [Visual Studio Code](https://github.com/nastaran-motiee/cheat-sheets/wiki/Visual-Studio-Code)
+
+
+
+
