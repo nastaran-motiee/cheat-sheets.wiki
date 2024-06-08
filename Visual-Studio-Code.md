@@ -10,3 +10,16 @@
 | `Ctrl`+`Shift`+`M`                                                                                              | Toggle Problems                                | Shows the Problems panel.<br/>  **Tip:** To loop through errors or warnings in the current file, you can press `F8`or `Shift`+`F8` which will show an inline zone detailing the problem and possible Code Actions (if available) |
 | `Ctrl`+`L`                                                                                                      | Select current line                            |
 | <ol> <li>`Ctrl` + `Shift` + `P`</li> <li>Select **Simple Browser: Show**</li> <li>Enter a web address</li></ol> | To open a browser window in Visual Studio Code |
+
+# What is a Dev Container?
+Dev Containers, also known as Development containers, are a feature within Visual Studio Code that enables you to define and configure a development environment using a Docker container. GitHub Codespaces makes use of this technology, allowing users to create customizable and reproducible development environments directly within their browser or in Visual Studio Code. This integration ensures a smooth and efficient development experience, providing developers with a consistent and personalized environment for their projects.
+
+GitHub Codespaces is accessible through both Visual Studio Code and a browser-based editor. This diagram from the official [Visual Studio Code docs](https://code.visualstudio.com/docs/devcontainers/containers)illustrates this functionality.
+![alt text](images/dev-container.png)
+
+### Specification
+- GitHub Codespaces identifies the required extensions using their Visual Studio Code marketplace ID.
+- Visit the GitHub Copilot extension on the Visual Studio Marketplace and find the ID.
+- Analyze the `.devcontainer/devcontainer.json` file and add the extension.
+
+By adding the GitHub Copilot extension to this file, you ensure that it's installed in the development container and available for use in the Codespace. With each configuration change, Codespaces displays a pop-up with a message indicating that an update has been detected, providing the option to rebuild.
