@@ -4,8 +4,8 @@ Welcome to the **Cheat Sheets**!
 Currently available cheat sheets are listed below in alphabetical order.
 Click on the desired cheat sheet to see the details.
 ### C
-#### [C# & .NET](https://github.com/nastaran-motiee/cheat-sheets/wiki/C%23-&-.NET)
-#### [CSS](https://github.com/nastaran-motiee/cheat-sheets/wiki/CSS)
+- #### [C# & .NET](https://github.com/nastaran-motiee/cheat-sheets/wiki/C%23-&-.NET)
+- #### [CSS](https://github.com/nastaran-motiee/cheat-sheets/wiki/CSS)
 ### D
 #### [Docker](https://github.com/nastaran-motiee/cheat-sheets/wiki/Docker)
 ### E
