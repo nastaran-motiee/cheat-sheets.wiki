@@ -10,3 +10,8 @@
 
 # Importing a GitHub repository using the command line
 ![Steps to import a GitHub repository using the command line](images/Importing-a-GitHub-repository-using-the-command-line.PNG)
+
+
+# Importing your project to GitHub
+![Step 1 to import](./images/import-part1.png)
+![Step 2 to import](./images/import-part2.png)
