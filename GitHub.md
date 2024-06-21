@@ -16,3 +16,9 @@
 ![Step 1 to import](./images/import-part1.png)
 ![Step 2 to import](./images/import-part2.png)
 
+
+# GitHub Copilot
+> [!TIP]
+> Here are some examples of useful prompts you can use with GitHub Copilot chat for a selected code snippet:
+> - Explain line by line
+> - Insert comments to explain this code line by line
