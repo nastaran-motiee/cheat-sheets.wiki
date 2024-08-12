@@ -1,4 +1,4 @@
-Welcome to the **Cheat Sheets**!
+Welcome to **Cheat Sheets**!
 
 # References alphabetically ordered
 Currently available cheat sheets are listed below in alphabetical order.
@@ -11,8 +11,11 @@ Click on the desired cheat sheet to see the details.
 #### [Docker](https://github.com/nastaran-motiee/cheat-sheets/wiki/Docker)
 ### E
 #### [Excel](https://github.com/nastaran-motiee/cheat-sheets/wiki/Excel)
+### F
+#### [Finance](https://github.com/nastaran-motiee/cheat-sheets/wiki/Finance)
 ### G
 #### [General Programming Concepts](https://github.com/nastaran-motiee/cheat-sheets/wiki/General-Programming-Concepts)
+#### [GitHub](https://github.com/nastaran-motiee/cheat-sheets/wiki/GitHub)
 ### H
 #### [HTML](https://github.com/nastaran-motiee/cheat-sheets/wiki/HTML)
 ### L
