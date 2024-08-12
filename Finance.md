@@ -20,3 +20,8 @@ Some examples of financial risk include:
 The S&P 500 is a stock market index that measures the stock performance of 500 large companies listed on stock exchanges in the United States. It is one of the most widely followed equity indices in the world.
 
 > [!TIP] You can buy S&P 500 through various financial instruments, such as mutual funds, ETFs (exchange-traded funds), and derivatives.
+
+
+# Glossary
+| English | فارسی | עברית |
+| ------- | ----- | ----- |
