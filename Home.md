@@ -4,15 +4,15 @@ Welcome to the **Cheat Sheets**!
 Currently available cheat sheets are listed below in alphabetical order.
 Click on the desired cheat sheet to see the details.
 
-- ### C
+### C
   #### [C# & .NET](https://github.com/nastaran-motiee/cheat-sheets/wiki/C%23-&-.NET)
   #### [CSS](https://github.com/nastaran-motiee/cheat-sheets/wiki/CSS)
 ### D
-- #### [Docker](https://github.com/nastaran-motiee/cheat-sheets/wiki/Docker)
+#### [Docker](https://github.com/nastaran-motiee/cheat-sheets/wiki/Docker)
 ### E
-- #### [Excel](https://github.com/nastaran-motiee/cheat-sheets/wiki/Excel)
+#### [Excel](https://github.com/nastaran-motiee/cheat-sheets/wiki/Excel)
 ### G
-- #### [General Programming Concepts](https://github.com/nastaran-motiee/cheat-sheets/wiki/General-Programming-Concepts)
+#### [General Programming Concepts](https://github.com/nastaran-motiee/cheat-sheets/wiki/General-Programming-Concepts)
 ### H
 #### [HTML](https://github.com/nastaran-motiee/cheat-sheets/wiki/HTML)
 ### L
