@@ -1,12 +1,9 @@
 <base href="https://github.com/nastaran-motiee/cheat-sheets/wiki/" target="_blank">
+<a style= "text-decoration: none;padding: 4px;border: 1px solid;border-radius: 4px;margin: 4px;" href="Finance-Hebrew#analysis-types" >Hebrew</a>
+<div style= "padding: 4px;border: 1px solid;border-radius: 4px;margin: 4px;">Hebrew</div>
 
 # Market
 
-<a style= "padding: 4px;border: 1px solid;
-            border-radius: 4px;
-            margin: 4px;
-            text-decoration: none !important;" href="Finance-Hebrew#analysis-types" >Hebrew</a>
- 
 - Financial markets include the stock markets, bond markets, commodities markets, money markets, and derivatives markets.
 - Each country, or financial center, has its own financial markets.
 - The biggest stock markets are in New York, London, and Tokyo.
