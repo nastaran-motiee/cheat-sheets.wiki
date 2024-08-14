@@ -1,6 +1,5 @@
-<head>
-    <base href="https://github.com/nastaran-motiee/cheat-sheets/wiki/" target="_blank">
-    <style>
+<base href="https://github.com/nastaran-motiee/cheat-sheets/wiki/" target="_blank">
+<style>
         a {
             padding: 4px;
             border: 1px solid;
@@ -11,8 +10,8 @@
         a:hover {
             background-color: #F0F8FF;
         }
-    </style>
-</head>
+</style>
+
 
 
 
