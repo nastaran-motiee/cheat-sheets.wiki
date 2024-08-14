@@ -1,6 +1,5 @@
 <base href="https://github.com/nastaran-motiee/cheat-sheets/wiki/" target="_blank">
-<a style= "text-decoration: none;padding: 4px;border: 1px solid;border-radius: 4px;margin: 4px;" href="Finance-Hebrew#analysis-types" >Hebrew</a>
-<div style= "padding: 4px;border: 1px solid;border-radius: 4px;margin: 4px;">Hebrew</div>
+<h1 style="color:blue;text-align:center;">This is a heading</h1>
 
 # Market
 
