@@ -16,8 +16,9 @@
 
 
 # Market
-[Hebrew](Finance-Hebrew#analysis-types) 
-[Persian](Finance-Hebrew#analysis-types) 
+
+<a href="Finance-Hebrew#analysis-types">Hebrew</a>
+ 
 - Financial markets include the stock markets, bond markets, commodities markets, money markets, and derivatives markets.
 - Each country, or financial center, has its own financial markets.
 - The biggest stock markets are in New York, London, and Tokyo.
