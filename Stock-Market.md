@@ -1,7 +1,6 @@
+<base href="https://github.com/nastaran-motiee/cheat-sheets/wiki/" target="_blank">
 
 # Market
-[Hebrew](Hebrew/Finance#analysis-types) 
-[Persian](Hebrew/Finance#analysis-types) 
 - Financial markets include the stock markets, bond markets, commodities markets, money markets, and derivatives markets.
 - Each country, or financial center, has its own financial markets.
 - The biggest stock markets are in New York, London, and Tokyo.
@@ -49,6 +48,8 @@ Support can be a price level on the chart or a price zone. In any event, support
 Resistance is the opposite of support. Prices move up because there is more demand than supply. As the prices move higher, there will come a point when selling will overwhelm the desire to buy. This happens for a variety of reasons. It could be that traders have determined that prices are too high or have met their target. It could be the reluctance of buyers to initiate new positions at such rich valuations. It could be for any other number of reasons. But a technician will clearly see on a price chart a level at which supply begins to overwhelm demand. This is resistance. Like support, it can be a level or a zone.
 
 
+
+
 # Glossary
 | English                     |                           فارسی |                  עברית |
 | :-------------------------- | ------------------------------: | ---------------------: |
@@ -71,3 +72,6 @@ Resistance is the opposite of support. Prices move up because there is more dema
 | Index fund                  | صندوق سرمایه‌گذاری مبتنی بر شاخص |               קרן מחקה |
 | Mutual fund                 |         صندوق سرمایه‌گذاری مشترک |             קרן נאמנות |
 
+# מסחר רציף
+מסחר רציף הוא שיטת מסחר בבורסה, בו ברגע שנמצאות פקודות קנייה ומכירה תואמות הן מתבצעות במחיר הנקבע ברגע הביצוע. שיטת המסחר ברצף שונה משיטת מסחר בזמנים קבועים בו פקודות מסחר נאספות ומתבצעות בזמן מסוים במחיר אחיד לכל העסקאות המתבצעת באותו זמן.
+**המסחר הרציף בנאסדק מתחיל ב-16:30 עד 23:00 בלילה (שעון ישראל).**
