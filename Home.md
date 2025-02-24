@@ -5,9 +5,10 @@ This is a collection of cheat sheets for various topics, including programming l
 
 # Table of Contents
 
-### C
-#### [C# & .NET](https://github.com/nastaran-motiee/cheat-sheets/wiki/C%23-&-.NET)
-#### [CSS](https://github.com/nastaran-motiee/cheat-sheets/wiki/CSS)
+**C**
+
+- [C# & .NET](https://github.com/nastaran-motiee/cheat-sheets/wiki/C%23-&-.NET)
+- [CSS](https://github.com/nastaran-motiee/cheat-sheets/wiki/CSS)
 
 ### E
 - [Excel](https://github.com/nastaran-motiee/cheat-sheets/wiki/Exel)
